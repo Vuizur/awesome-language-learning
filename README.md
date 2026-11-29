@@ -122,6 +122,7 @@ You need illustrations for your project? Look no further.
 
 ### Other Great Projects
 * [WantWords](https://github.com/thunlp/WantWords) - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
+* [Pronunciada](https://github.com/moglearn/pronunciada) - An open source library that scores a learner's pronunciation sound by sound against the sentence they read, in 10 languages, offline on the CPU. Has a CLI, a Python API, a local HTTP server and an Azure-compatible output format.
 
 ## Useful Resources
 
