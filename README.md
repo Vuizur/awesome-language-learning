@@ -40,6 +40,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [trunk](https://github.com/theiceshelf/trunk) - Very pretty UI, works pretty well (although the author says it's unstable) and supports 8 languages.
 * [lwt](https://github.com/HugoFara/lwt) - A self-hosted version (requires a bit of effort to get running) with a long history.
 * [Lute](https://github.com/LuteOrg/lute-v3) - Learning Using Texts (Lute). A partial rewrite of lwt.
+* [LinguaReader](https://github.com/yusufdinc974/LinguaReader) - Desktop app (Windows, macOS, Linux) for reading PDFs, EPUBs and manga (with OCR). Click a word to translate and save it, saved words stay highlighted, and you review them with spaced repetition. Offline Wiktionary dictionaries and Anki export.
 
 ### Reader Programs or extensions
 * [tachiyomi](https://github.com/tachiyomiorg/tachiyomi) - An manga reader that can fetch manga in many different languages.
