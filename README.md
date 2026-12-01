@@ -44,6 +44,7 @@ These applications allow you to read texts with an integrated system to look up 
 ### Reader Programs or extensions
 * [tachiyomi](https://github.com/tachiyomiorg/tachiyomi) - An manga reader that can fetch manga in many different languages.
 * [KOReader](https://github.com/koreader/koreader) - An open source ebook reader app that runs on many devices and has a lot of integrated dictionaries that can be downloaded with one click.
+* [Kairon](https://readkairon.com) - Free, offline-first Android and Amazon Fire ebook reader (EPUB, PDF, CBZ) with in-page translation, sentence-highlighted Read Aloud using offline device voices, and optional Spoiler-Locked AI Q&A.
 * [WordDumb](https://github.com/xxyzz/WordDumb) - A program that edits ebooks so that simplified definitions are shown over complicated words. It also supports generating Kindle X-Ray.
 * [fluentcards](https://github.com/katspaugh/fluentcards) - A website that allows you to turn your kindle lookups into Anki flashcards
 
