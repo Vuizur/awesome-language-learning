@@ -78,6 +78,7 @@ These applications allow you to read texts with an integrated system to look up 
 
 ### Courses
 * [Language Transfer](https://github.com/language-transfer/lt-app) - An app that offers completely free audio courses for several languages.
+* [Typing Studio](https://github.com/peterkuo/typing-studio) - Free, ad-free, 100% offline single-file touch-typing & language tutor ([live demo](https://peterkuo.github.io/typing-studio/), 15 keyboards × 15 UI languages, floating hands, 41-key mastery heatmap, WCAG AAA themes, MIT).
 
 ### Chrome Extensions
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) - An extension that highlights rare words in texts.
