@@ -34,6 +34,7 @@ A curated list of amazing projects that help you learn languages.
 
 ### Chatbots
 * [ChatGPT](https://chat.openai.com/) - very good for practicing a wide variety for languages. Especially with the new version that can listen and reply to you in voice (freely available in the app).
+* [Lingo Arena](https://lingo-arena.com) - AI language-learning app for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice, an explanation for every question and real-time AI conversation by text or hands-free voice, with corrections.
   
 ### Learning With Texts (LinQ-like)
 These applications allow you to read texts with an integrated system to look up words, mark them as known, and track your progress.
