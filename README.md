@@ -122,6 +122,7 @@ You need illustrations for your project? Look no further.
 
 ### Other Great Projects
 * [WantWords](https://github.com/thunlp/WantWords) - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
+* [Library of Alexandria classics dataset](https://huggingface.co/datasets/loa-press/classics-reading-list) - 1,293 classic books and their 6,663 language editions with page URLs (CSV, CC BY 4.0), plus an MIT-licensed [MCP server and REST API](https://github.com/ltvspot/library-of-alexandria-mcp) to search them.
 
 ## Useful Resources
 
