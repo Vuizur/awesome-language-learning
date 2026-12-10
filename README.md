@@ -82,6 +82,7 @@ These applications allow you to read texts with an integrated system to look up 
 ### Chrome Extensions
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) - An extension that highlights rare words in texts.
 * [pronounce](https://github.com/filipeisho/pronounce) - An extension that correctly pronounces words.
+* [wordtide](https://github.com/Jatinprajapati7869/wordtide) - Swaps a few words on the English pages you read into Spanish, French, German, Japanese, Italian or Portuguese, and brings back the ones you're still learning for review.
 
 ## Developer Resources
 
