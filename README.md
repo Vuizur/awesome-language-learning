@@ -34,7 +34,6 @@ A curated list of amazing projects that help you learn languages.
 
 ### Chatbots
 * [ChatGPT](https://chat.openai.com/) - very good for practicing a wide variety for languages. Especially with the new version that can listen and reply to you in voice (freely available in the app).
-* [Lingo Arena](https://lingo-arena.com) - AI language-learning app for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice, an explanation for every question and real-time AI conversation by text or hands-free voice, with corrections.
   
 ### Learning With Texts (LinQ-like)
 These applications allow you to read texts with an integrated system to look up words, mark them as known, and track your progress.
@@ -79,6 +78,7 @@ These applications allow you to read texts with an integrated system to look up 
 
 ### Courses
 * [Language Transfer](https://github.com/language-transfer/lt-app) - An app that offers completely free audio courses for several languages.
+* [Lingo Arena](https://lingo-arena.com) - AI language-learning app for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice, an explanation for every question and real-time AI conversation by text or hands-free voice, with corrections.
 
 ### Chrome Extensions
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) - An extension that highlights rare words in texts.
