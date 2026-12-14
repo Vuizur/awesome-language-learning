@@ -53,6 +53,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [tatoeba-to-anki](https://github.com/Vuizur/tatoeba-to-anki) - A project that allows you to generate Anki decks with translations.
 * [ankigenbot](https://github.com/damaru2/ankigenbot) - A telegram bot that automatically creates Anki flashcards for words you send to it.
 * [FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki) - An optimized spaced repetition algorithm that should minimize review time.
+* [Word Atlas / Ciguang](https://github.com/designfuchen/word-atlas) - Free open-source visual English vocabulary web app & CC BY 4.0 dataset (7,298 illustrated IELTS words, UK/US audio, FSRS-6 spaced repetition) with a native iOS companion app in 5 languages.
 * [vocage](https://github.com/proycon/vocage) - A spaced repetition program in the terminal
 
 ### Video Players (or extensions)
