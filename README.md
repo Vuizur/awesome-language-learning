@@ -96,6 +96,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [wordnet-as-a-service](https://github.com/jacopofar/wordnet-as-a-service) - A REST interface for WordNet.
 * [Proficiency](https://github.com/xxyzz/Proficiency/tree/master) - A library that extracts short definitions from kaikki data.
 * [dictcc-stardict](https://github.com/Linus789/dictcc-stardict) - Tool to convert the dict.cc dictionaries to stardict format.
+* [Open Book Translation Glossaries](https://github.com/Swanlament/open-book-translation-glossaries) - CC0 CSV files with literary vocabulary, usage notes and bilingual reading checklists.
 
 ### Translation
 * [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)
