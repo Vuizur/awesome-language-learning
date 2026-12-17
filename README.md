@@ -122,6 +122,7 @@ You need illustrations for your project? Look no further.
 
 ### Other Great Projects
 * [WantWords](https://github.com/thunlp/WantWords) - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
+* [spanish-grammar-traps](https://github.com/fluenvo/spanish-grammar-traps) - Structured tables and JSON of Spanish grammar pitfalls (ser/estar, por/para, preterite/imperfect, subjunctive triggers, prepositions, noun gender) checked against RAE, including cases where both options are valid (CC BY 4.0).
 
 ## Useful Resources
 
