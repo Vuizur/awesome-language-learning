@@ -64,6 +64,8 @@ These applications allow you to read texts with an integrated system to look up 
 ### Language Learning Games
 * [LibreLingo](https://github.com/LibreLingo/LibreLingo) - An open-source Duolingo-like game.
 * [Game2Text](https://github.com/mathewthe2/Game2Text) - A program that makes it easy to look up words in Visual Novels.
+* [MalmunClick](https://henry88587113-tech.github.io/korean-click-flow/) - A free Korean learning site with digital textbooks, typing, sentence-ordering, listening and vocabulary games, a 466-question maze escape room, and an AI avatar tutor that corrects grammar and pronunciation in voice or text chat.
+* [YoungGo](https://henry88587113-tech.github.io/speak-young-go/) - A free-to-start English learning site with 15 browser games, levelled textbooks from A1 to B2, a 340-question maze escape room, and an AI avatar tutor for spoken conversation.
 
 ### Open Source Games (with a lot of text and translations)
 * [Unciv](https://github.com/yairm210/Unciv) - Awesome strategy game (Civ 5 remake) with very low resource requirements and great desktop + mobile support.
