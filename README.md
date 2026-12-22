@@ -82,6 +82,7 @@ These applications allow you to read texts with an integrated system to look up 
 ### Chrome Extensions
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) - An extension that highlights rare words in texts.
 * [pronounce](https://github.com/filipeisho/pronounce) - An extension that correctly pronounces words.
+* [Cotton](https://www.heycotton.app/for/language-learning) - Speaking practice out loud with one correction per round, phrases explained on the page you are reading, and flashcards made from videos.
 
 ## Developer Resources
 
