@@ -122,6 +122,7 @@ You need illustrations for your project? Look no further.
 
 ### Other Great Projects
 * [WantWords](https://github.com/thunlp/WantWords) - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
+* [Parlbeau](https://parlbeau.com/) - Type one sentence and see it displayed in 24 languages side by side, with audio playback and voting on the best-looking and best-sounding versions.
 
 ## Useful Resources
 
