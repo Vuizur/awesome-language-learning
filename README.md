@@ -82,6 +82,7 @@ These applications allow you to read texts with an integrated system to look up 
 ### Chrome Extensions
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) - An extension that highlights rare words in texts.
 * [pronounce](https://github.com/filipeisho/pronounce) - An extension that correctly pronounces words.
+* [BlueBlox AI Sidebar](https://blueblox.global) - Free 58-language in-place webpage translator with Show Original toggle and AI explanations for Chrome, Edge, and Firefox.
 
 ## Developer Resources
 
