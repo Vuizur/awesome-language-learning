@@ -96,6 +96,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [wordnet-as-a-service](https://github.com/jacopofar/wordnet-as-a-service) - A REST interface for WordNet.
 * [Proficiency](https://github.com/xxyzz/Proficiency/tree/master) - A library that extracts short definitions from kaikki data.
 * [dictcc-stardict](https://github.com/Linus789/dictcc-stardict) - Tool to convert the dict.cc dictionaries to stardict format.
+* [ai-pronunciation-glossary](https://github.com/nasadunadu/ai-pronunciation-glossary) - Open CC-BY-4.0 pronunciation lexicon (IPA, US respelling, Japanese katakana) for 321 AI and developer terms, paired with free audio pages at [SayAI](https://hhd.mykkai.com/en/).
 
 ### Translation
 * [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)
