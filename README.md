@@ -64,6 +64,7 @@ These applications allow you to read texts with an integrated system to look up 
 ### Language Learning Games
 * [LibreLingo](https://github.com/LibreLingo/LibreLingo) - An open-source Duolingo-like game.
 * [Game2Text](https://github.com/mathewthe2/Game2Text) - A program that makes it easy to look up words in Visual Novels.
+* [Typing Studio](https://github.com/peterkuo/typing-studio) - Open-source, offline-first touch typing trainer supporting 17 world keyboard layouts (Japanese, Korean, Zhuyin, Russian, Arabic, Thai, German, etc.) with floating hand guides and printable SVG keyboard charts.
 
 ### Open Source Games (with a lot of text and translations)
 * [Unciv](https://github.com/yairm210/Unciv) - Awesome strategy game (Civ 5 remake) with very low resource requirements and great desktop + mobile support.
