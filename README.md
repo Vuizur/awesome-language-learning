@@ -60,6 +60,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [Immersive](https://github.com/Ben-Kerman/immersive) - A similar program to mpvacious.
 * [voracious](https://github.com/rsimmons/voracious) - A video player that has several features directed at language learning.
 * [subadub](https://github.com/rsimmons/subadub) - An extension for Netflix that allows downloading SRT and makes them copyable (so that you can look up the words).
+* [LinguaMiner](https://github.com/thecopybookhare-cmd/lingua-miner) - Click a word in the subtitles and get an Anki card with the scene, the voice and a translation. Works with your own videos and, with its Chrome extension, over Netflix and most web players. Free and open source, thirteen languages, runs on your own computer. Also reads epubs.
 
 ### Language Learning Games
 * [LibreLingo](https://github.com/LibreLingo/LibreLingo) - An open-source Duolingo-like game.
