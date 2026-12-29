@@ -62,6 +62,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [subadub](https://github.com/rsimmons/subadub) - An extension for Netflix that allows downloading SRT and makes them copyable (so that you can look up the words).
 
 ### Language Learning Games
+* [Phonoko](https://phonoko.com) - Free web playground turning English listening dictation, 8-color phonics, 48 interactive IPA mouth guides, and FSRS spaced repetition into a piano-rhythm typing game.
 * [LibreLingo](https://github.com/LibreLingo/LibreLingo) - An open-source Duolingo-like game.
 * [Game2Text](https://github.com/mathewthe2/Game2Text) - A program that makes it easy to look up words in Visual Novels.
 
