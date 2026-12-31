@@ -31,6 +31,7 @@ A curated list of amazing projects that help you learn languages.
 * [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) - 14 monolingual dictionaries extracted from Wiktionary in several languages.
 * [Wiktionary-Dictionaries](https://github.com/Vuizur/Wiktionary-Dictionaries) - Dictionaries extracted from the English Wiktionary, supporting 300+ languages with definitions in English.
 * [dictionariez](https://github.com/pnlpal/dictionariez) - A browser extension to look up words on web pages.
+* [XO English](https://www.xoenglish.com/tools/movie-quote-finder/) - Free, no-login audiovisual English corpus indexing 4.94M timestamped lines across 29 TV series, 518 films, 6,523 TED Talks, and 1,197 classic books with unlimited multi-clip playback and 11-language context translations.
 
 ### Chatbots
 * [ChatGPT](https://chat.openai.com/) - very good for practicing a wide variety for languages. Especially with the new version that can listen and reply to you in voice (freely available in the app).
