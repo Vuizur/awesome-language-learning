@@ -54,6 +54,7 @@ These applications allow you to read texts with an integrated system to look up 
 * [ankigenbot](https://github.com/damaru2/ankigenbot) - A telegram bot that automatically creates Anki flashcards for words you send to it.
 * [FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki) - An optimized spaced repetition algorithm that should minimize review time.
 * [vocage](https://github.com/proycon/vocage) - A spaced repetition program in the terminal
+* [Hearline SRT/WebVTT to Anki Converter](https://hearlineapp.com/en/srt-to-anki) - Free, 100% client-side browser tool that pairs dual-track `.srt`/`.vtt` subtitles by timestamp overlap and exports modern Anki `.tsv` decks (`#separator:tab`, `#tags column:4`) with zero uploads.
 
 ### Video Players (or extensions)
 * [mpvacious](https://github.com/Ajatt-Tools/mpvacious) - Allows you to automatically create Anki flashcards out of the TV shows you are watching.
